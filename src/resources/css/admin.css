@@ -1,0 +1,13 @@
+span.required {
+    color: red;
+}
+
+.login-card {
+    max-width: 500px;
+}
+
+:root {
+    --bs-body-bg: var(--tblr-bg-surface);
+    --bs-body-color: var(--tblr-body-color);
+    --bs-tertiary-bg: var(--tblr-bg-surface-secondary);
+}
