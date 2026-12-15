@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Admin\AdminController;
 use App\Http\Controllers\Admin\LoginController;
 use Illuminate\Support\Facades\Route;
 
@@ -16,6 +17,9 @@ Route::middleware('auth:admin')->group(function () {
     Route::get('/', function () {
         return view('welcome');
     })->name('index');
+
+    Route::get('{admin}/edit', [AdminController::class, 'edit'])->name('edit');
+    Route::put('{admin}/update', [AdminController::class, 'update'])->name('update');
 
     // Admin Logout
     Route::post('/logout', [LoginController::class, 'logout'])->name('logout');
