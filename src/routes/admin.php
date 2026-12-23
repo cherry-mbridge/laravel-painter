@@ -2,6 +2,8 @@
 
 use App\Http\Controllers\Admin\AdminController;
 use App\Http\Controllers\Admin\LoginController;
+use App\Http\Controllers\Admin\ProductModelController;
+use App\Http\Controllers\Admin\PainterProductController;
 use Illuminate\Support\Facades\Route;
 
 Route::middleware('guest:admin')->controller(LoginController::class)->group(function () {
@@ -23,4 +25,8 @@ Route::middleware('auth:admin')->group(function () {
 
     // Admin Logout
     Route::post('/logout', [LoginController::class, 'logout'])->name('logout');
+
+    Route::resource('models', ProductModelController::class);
+
+    Route::resource('painter-products', PainterProductController::class);
 });

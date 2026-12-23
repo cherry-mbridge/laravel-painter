@@ -11,3 +11,47 @@ span.required {
     --bs-body-color: var(--tblr-body-color);
     --bs-tertiary-bg: var(--tblr-bg-surface-secondary);
 }
+
+.print-stage {
+    position: relative;
+    width: 512px;
+    height: 512px;
+    max-width: 100%;
+    margin: auto;
+    overflow: hidden;
+    background: #f1f5f9;
+}
+
+.print-stage img {
+    position: absolute;
+    inset: 0;
+    width: 512px;
+    height: 512px;
+    object-fit: fill;
+    z-index: 1;
+}
+
+.print-stage .canvas-container {
+    position: absolute !important;
+    top: 0;
+    left: 0;
+    z-index: 2;
+}
+
+.print-stage canvas {
+    display: block;
+}
+
+.print-stage .upper-canvas {
+    z-index: 2;
+}
+
+#tshirtCanvas {
+    display: block;
+    width: 500px;
+    height: 600px;
+}
+
+.canvas-container {
+    display: block;
+}

@@ -1,3 +1,48 @@
 @import '@tabler/core/dist/css/tabler.min.css';
 @import '@tabler/icons-webfont/dist/tabler-icons.min.css';
 @import 'admin.css';
+
+.painter-canvas-wrapper {
+    width: 100%;
+    overflow: auto;
+    display: flex;
+    justify-content: center;
+    background: #f1f5f9;
+    padding: 15px;
+}
+
+.painter-canvas-wrapper canvas {
+    border: 1px solid #ddd;
+    background: white;
+}
+
+.painter-stage {
+    position: relative;
+    width: 512px;
+    height: 512px;
+    margin: auto;
+    overflow: hidden;
+}
+
+#shirt-template {
+    position: absolute;
+    inset: 0;
+    width: 512px;
+    height: 512px;
+    object-fit: fill;
+    z-index: 1;
+}
+
+#design-canvas {
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 2;
+}
+
+#zone-guide {
+    position: absolute;
+    pointer-events: none;
+    box-sizing: border-box;
+    z-index: 3;
+}
